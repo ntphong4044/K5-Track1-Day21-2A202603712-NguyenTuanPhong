@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Nguyễn Tuấn Phong
+- Mã học viên: 2A202603712
+- Bài đã chọn: A (Trợ lý đặt vé Nhà xe Đồng Hành)
+- Công cụ và model dùng cho Chat App v1 và v2: Claude (Anthropic), cùng model cho cả v1 và v2
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: 8/24 ca đạt (33%), 2 lỗi nghiêm trọng (app xác nhận đặt vé). Điểm yếu chính: điền giờ không có trong lịch, đoán thay thông tin mơ hồ.
+- Kết quả v2: 24/24 ca đạt (100%), 0 lỗi nghiêm trọng. Thêm lịch chạy, luật cấm xác nhận, luật để trống khi mơ hồ vào prompt.
+- Quyết định **Ship**: qua mọi ngưỡng quality bar (C1=100% >= 75%, C3=2.0 >= 1.5, critical=0), không có ca thụt lùi ở nhóm nặng, tốt lên +67 điểm % — đúng luật Ship đã commit trước khi chạy.
