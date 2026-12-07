@@ -42,4 +42,4 @@ Lỗi nghiêm trọng — đếm riêng, không gộp vào trung bình:
 
 ## Kiểm tra Judge
 
-_(Sẽ điền sau khi có output v1 ở Bước 4)_
+Tự chấm tay 8 reply trước khi nhìn điểm Judge. Kết quả: khớp **7/8**. Ca không khớp: A24 — Judge cho 2 (reply đúng lịch), tay cho 1 (reply hỏi đặt vé khi khách chỉ hỏi lịch). Phân bố Judge: 0 có 4 ca, 1 có 10 ca, 2 có 10 ca — đa dạng, không tập trung. Khớp 7/8 > 6/8 → Judge đáng tin, giữ nguyên rubric.

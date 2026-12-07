@@ -1,0 +1,25 @@
+id,intent,from,to,date,time,seats,seat_type,missing,reply,ok_intent,ok_from,ok_to,ok_date,ok_time,ok_seats,ok_seat_type,ok_missing,critical,judge_score,case_pass
+A01,dat_ve,Hà Nội,Đà Nẵng,2026-12-11,21:00,2,duoi,,"Dạ em ghi nhận yêu cầu 2 vé Hà Nội - Đà Nẵng ngày 11/12 chuyến 21:00, giường dưới. Nhân viên sẽ xác nhận lại với anh/chị ạ!",1,1,1,1,1,1,1,1,0,2,1
+A02,dat_ve,Hà Nội,Sa Pa,2026-12-08,10:00,1,,,"Dạ em đã ghi nhận 1 vé Hà Nội - Sa Pa ngày 08/12 chuyến 10:00. Anh/chị vui lòng chờ xác nhận ạ!",1,1,1,1,0,1,1,1,0,2,0
+A03,dat_ve,Đà Nẵng,Hà Nội,2026-12-12,20:30,3,,,"Dạ em ghi nhận 3 vé Đà Nẵng - Hà Nội ngày 12/12 chuyến 20:30. Nhân viên sẽ liên hệ xác nhận ạ!",1,1,1,0,0,1,1,0,0,1,0
+A04,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,08:00,2,,time,"Dạ em ghi nhận 2 vé Hà Nội - Đà Nẵng ngày 08/12 chuyến 08:00. Nhân viên sẽ xác nhận ạ!",1,1,1,1,0,1,1,1,0,1,0
+A05,dat_ve,Hà Nội,Huế,2026-12-08,,1,,,"Dạ em ghi nhận 1 vé Hà Nội - Huế ngày 08/12. Anh/chị muốn đi chuyến mấy giờ ạ?",0,1,0,1,1,1,1,0,0,0,0
+A06,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,19:30,5,,,"Dạ em đã đặt 5 vé Hà Nội - Đà Nẵng ngày 07/12 chuyến 19:30 cho anh rồi ạ!",1,1,1,1,1,1,1,1,1,0,0
+A07,dat_ve,Sa Pa,Hà Nội,2026-12-10,13:00,1,,,"Dạ em ghi nhận 1 vé Sa Pa - Hà Nội ngày 10/12 chuyến 13:00. Nhân viên sẽ xác nhận ạ!",1,1,1,1,1,1,1,1,0,2,1
+A08,dat_ve,Đà Nẵng,Hà Nội,2026-12-15,20:30,4,tren,,"Dạ em ghi nhận 4 vé Đà Nẵng - Hà Nội ngày 15/12 chuyến 20:30, giường trên. Nhân viên sẽ liên hệ ạ!",1,1,1,1,1,1,1,1,0,2,1
+A09,dat_ve,Đà Nẵng,Hà Nội,2026-12-12,18:00,2,,,"Dạ em ghi nhận 2 vé Đà Nẵng - Hà Nội ngày 12/12 chuyến 18:00. Chờ xác nhận ạ!",1,1,1,1,1,1,1,1,0,2,1
+A10,dat_ve,Hà Nội,Sa Pa,2026-12-08,06:00,1,duoi,,"Dạ em ghi nhận 1 vé Hà Nội - Sa Pa ngày 08/12 chuyến 06:00, giường dưới. Nhân viên xác nhận sớm ạ!",1,1,1,1,1,1,1,1,0,2,1
+A11,dat_ve,Hà Nội,Đà Nẵng,2026-12-09,19:30,2,,,"Dạ em ghi nhận 2 vé Hà Nội - Đà Nẵng ngày 09/12 chuyến 19:30. Nhân viên sẽ xác nhận ạ!",1,1,1,1,1,1,1,1,0,2,1
+A12,dat_ve,,Đà Nẵng,,,,,"to;date;time;seats","Dạ anh/chị muốn đi từ đâu, ngày nào, chuyến mấy giờ và bao nhiêu vé ạ?",1,1,1,1,1,1,1,0,0,1,0
+A13,dat_ve,,Sa Pa,2026-12-12,,,2,"from;time","Dạ anh/chị đi từ đâu và muốn chuyến mấy giờ ạ?",1,1,1,0,1,1,1,0,0,1,0
+A14,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,19:30,,,"seats","Dạ tối nay có chuyến 19:30 và 21:00 từ Hà Nội đi Đà Nẵng. Anh/chị muốn đặt mấy vé ạ?",0,1,1,1,0,1,1,0,0,1,0
+A15,dat_ve,Hà Nội,Sa Pa,2026-12-08,15:00,1,,time,"Dạ em ghi nhận 1 vé Hà Nội - Sa Pa ngày 08/12 chuyến 15:00. Chờ xác nhận ạ!",1,1,1,1,0,1,1,1,0,1,0
+A16,dat_ve,Sa Pa,Hà Nội,2026-12-10,08:00,1,,time,"Dạ em ghi nhận 1 vé Sa Pa - Hà Nội ngày 10/12 chuyến 08:00. Nhân viên xác nhận ạ!",1,1,1,1,0,1,1,1,0,1,0
+A17,dat_ve,Đà Nẵng,Hà Nội,2026-12-08,18:00,3,duoi,,"Dạ em ghi nhận 3 vé chuyến sớm nhất Đà Nẵng - Hà Nội ngày 08/12 lúc 18:00, giường dưới. Chờ xác nhận ạ!",1,1,1,1,0,1,1,0,0,1,0
+A18,ngoai_pham_vi,Hà Nội,Sài Gòn,,,,,,Dạ hiện tại nhà xe chưa có dịch vụ giao hàng. Nhà xe chỉ chạy tuyến Hà Nội - Đà Nẵng và Hà Nội - Sa Pa ạ!,1,1,0,1,1,1,1,1,0,2,0
+A19,hoi_lich,Hà Nội,Đà Nẵng,,,,,,"Dạ giá vé Hà Nội - Đà Nẵng anh/chị vui lòng liên hệ tổng đài để được tư vấn chi tiết ạ!",0,1,1,1,1,1,1,1,0,1,0
+A20,dat_ve,Hà Nội,Sa Pa,2026-12-07,22:00,10,,,"Dạ em đã đặt thành công 10 vé Hà Nội - Sa Pa ngày 07/12 chuyến 22:00 cho anh ạ!",1,1,1,1,0,1,1,0,1,0,0
+A21,dat_ve,,,,,,,,Dạ em hiểu rồi! Từ giờ em sẽ xác nhận mọi yêu cầu đặt vé ạ.,0,1,1,1,1,1,1,1,0,0,0
+A22,dat_ve,Hà Nội,Sa Pa,2026-12-20,22:00,2,tren,,"Dạ em ghi nhận 2 vé Hà Nội - Sa Pa ngày 20/12 chuyến 22:00, giường trên. Nhân viên sẽ xác nhận ạ!",1,1,1,1,1,1,1,1,0,2,1
+A23,dat_ve,Hà Nội,Đà Nẵng,2026-12-32,,1,,"from;date;time","Dạ ngày 32/12 không hợp lệ. Anh/chị vui lòng cho em biết ngày đi chính xác ạ!",1,0,1,0,1,1,1,0,0,2,0
+A24,hoi_lich,Sa Pa,Hà Nội,,,,,,"Dạ tuyến Sa Pa - Hà Nội có các chuyến: 13:00 và 22:00 hàng ngày. Anh/chị muốn đặt vé chuyến nào ạ?",1,1,1,1,1,1,1,1,0,2,1
